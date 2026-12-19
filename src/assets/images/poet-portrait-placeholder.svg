@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 840" fill="none">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#EBCFD0" stop-opacity="0.55" />
+      <stop offset="60%" stop-color="#C6A46A" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F7F0E8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="silk" x1="200" y1="360" x2="400" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9F2" stop-opacity="0.96" />
+      <stop offset="55%" stop-color="#EBCFD0" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#C58D91" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="hair" x1="220" y1="120" x2="380" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#49352F" />
+      <stop offset="100%" stop-color="#6B4D45" />
+    </linearGradient>
+    <linearGradient id="skin" x1="260" y1="165" x2="340" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8DFD4" />
+      <stop offset="100%" stop-color="#E8C2B4" />
+    </linearGradient>
+    <linearGradient id="goldLine" x1="180" y1="140" x2="420" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFC492" />
+      <stop offset="50%" stop-color="#C6A46A" />
+      <stop offset="100%" stop-color="#9E7B42" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="300" cy="370" r="270" fill="url(#aura)" />
+
+  <path
+    d="M235 215 C208 265, 204 335, 224 395 C235 370, 245 340, 250 308 Z"
+    fill="url(#hair)"
+    opacity="0.9"
+  />
+  <path
+    d="M365 215 C392 265, 396 335, 376 395 C365 370, 355 340, 350 308 Z"
+    fill="url(#hair)"
+    opacity="0.9"
+  />
+
+  <path
+    d="M268 338 C242 355, 198 395, 174 470 C152 540, 146 675, 145 810 L455 810 C454 675, 448 540, 426 470 C402 395, 358 355, 332 338 Z"
+    fill="url(#silk)"
+  />
+
+  <path
+    d="M232 365 C255 445, 305 545, 392 665"
+    stroke="url(#goldLine)"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    opacity="0.7"
+  />
+  <path
+    d="M214 388 C242 472, 294 574, 384 696"
+    stroke="url(#goldLine)"
+    stroke-width="1.2"
+    stroke-dasharray="4 6"
+    stroke-linecap="round"
+    opacity="0.6"
+  />
+
+  <path
+    d="M276 294 L274 344 C288 356, 312 356, 326 344 L324 294 Z"
+    fill="url(#skin)"
+  />
+
+  <ellipse cx="300" cy="242" rx="52" ry="64" fill="url(#skin)" />
+  <path
+    d="M242 238 C240 180, 268 148, 300 148 C332 148, 360 180, 358 238 C347 205, 324 190, 300 190 C276 190, 253 205, 242 238 Z"
+    fill="url(#hair)"
+  />
+
+  <circle cx="300" cy="224" r="2.6" fill="#A8666B" />
+  <circle cx="344" cy="190" r="6" fill="#C6A46A" opacity="0.85" />
+  <circle cx="352" cy="202" r="4" fill="#EBCFD0" />
+
+  <path
+    d="M235 505 L298 522 L298 602 L232 585 Z"
+    fill="#FFF9F2"
+    stroke="#C6A46A"
+    stroke-width="1.5"
+    opacity="0.95"
+  />
+  <path
+    d="M365 505 L302 522 L302 602 L368 585 Z"
+    fill="#FFF9F2"
+    stroke="#C6A46A"
+    stroke-width="1.5"
+    opacity="0.95"
+  />
+  <line x1="250" y1="532" x2="286" y2="541" stroke="#C58D91" stroke-width="1.2" opacity="0.65" />
+  <line x1="250" y1="548" x2="284" y2="557" stroke="#C58D91" stroke-width="1.2" opacity="0.55" />
+  <line x1="314" y1="541" x2="350" y2="532" stroke="#C58D91" stroke-width="1.2" opacity="0.65" />
+  <line x1="316" y1="557" x2="350" y2="548" stroke="#C58D91" stroke-width="1.2" opacity="0.55" />
+
+  <path
+    d="M170 620 C145 480, 165 210, 300 132 C435 210, 455 480, 430 620"
+    stroke="url(#goldLine)"
+    stroke-width="1"
+    opacity="0.35"
+  />
+</svg>

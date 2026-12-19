@@ -1,0 +1,110 @@
+# Revati's Poem World (रेवती संदिप चव्हाण)
+
+> Official Marathi poetry portfolio of 14-year-old published poet Revati Sandip Chavan (author of "कलाकाव्यकुंज", India Book of Records holder).
+
+- Home: https://revatis-poem-world.vercel.app/
+- Poems Archive (99 Marathi poems): https://revatis-poem-world.vercel.app/poems
+- Book Reader (कलाकाव्यकुंज): https://revatis-poem-world.vercel.app/book
+- About & Awards: https://revatis-poem-world.vercel.app/about
+- Contact: https://revatis-poem-world.vercel.app/contact
+
+## Poems
+- गुरु: https://revatis-poem-world.vercel.app/poems/guru
+- बळीराजा: https://revatis-poem-world.vercel.app/poems/baliraja
+- नातं: https://revatis-poem-world.vercel.app/poems/natan
+- क्षण: https://revatis-poem-world.vercel.app/poems/kshan
+- पाऊस: https://revatis-poem-world.vercel.app/poems/paus
+- विठुमाऊली: https://revatis-poem-world.vercel.app/poems/vithumauli
+- रघुनंदन श्रीराम: https://revatis-poem-world.vercel.app/poems/raghunandan_shriram
+- पौर्णिमेचा चंद्र: https://revatis-poem-world.vercel.app/poems/pournimecha_chandra
+- एक क्षण आईचा: https://revatis-poem-world.vercel.app/poems/ek%20kshan_aicha
+- आयुष्याचे आभार: https://revatis-poem-world.vercel.app/poems/ayushyache_aabhar
+- आयुष्य: https://revatis-poem-world.vercel.app/poems/ayushyach
+- मुकुंदा: https://revatis-poem-world.vercel.app/poems/mukunda
+- प्रसंग: https://revatis-poem-world.vercel.app/poems/prasang
+- शूरवीर: https://revatis-poem-world.vercel.app/poems/shoorveer
+- असे कसे?: https://revatis-poem-world.vercel.app/poems/ase_kase
+- बाप म्हणजे काय?: https://revatis-poem-world.vercel.app/poems/bap_mhanje_kay
+- मन: https://revatis-poem-world.vercel.app/poems/man
+- जीवनात हसून बघ: https://revatis-poem-world.vercel.app/poems/jeevanat_hasun_bagh
+- भाजी घ्या भाजी: https://revatis-poem-world.vercel.app/poems/bhaji_ghya_bhaji
+- छोटीशी बहीण: https://revatis-poem-world.vercel.app/poems/chotishi%20bahini
+- आई: https://revatis-poem-world.vercel.app/poems/aai
+- माय मराठी: https://revatis-poem-world.vercel.app/poems/maa_marathi
+- पक्षी: https://revatis-poem-world.vercel.app/poems/pakshi
+- गुढीपाडवा: https://revatis-poem-world.vercel.app/poems/gudi_padwa
+- होळी: https://revatis-poem-world.vercel.app/poems/holi
+- नारी शक्ती: https://revatis-poem-world.vercel.app/poems/nari_shakti
+- साहित्य संमेलन: https://revatis-poem-world.vercel.app/poems/sahitya_sammelan
+- नूतन वर्ष: https://revatis-poem-world.vercel.app/poems/nutan_varsh
+- मकर संक्रांत: https://revatis-poem-world.vercel.app/poems/makar_sankrant
+- प्रिय बाई: https://revatis-poem-world.vercel.app/poems/priya_bai
+- माय: https://revatis-poem-world.vercel.app/poems/mai
+- दिवाळी: https://revatis-poem-world.vercel.app/poems/diwali
+- माझा बाप्पा: https://revatis-poem-world.vercel.app/poems/majha_bappa
+- इस्रो: https://revatis-poem-world.vercel.app/poems/isro
+- क्रांतिकारक: https://revatis-poem-world.vercel.app/poems/krantikarak
+- आई: https://revatis-poem-world.vercel.app/poems/aai2
+- गुरु: https://revatis-poem-world.vercel.app/poems/guru2
+- मेघगर्जना: https://revatis-poem-world.vercel.app/poems/meghgarjana
+- मैत्री: https://revatis-poem-world.vercel.app/poems/maitri
+- वडील: https://revatis-poem-world.vercel.app/poems/vadil
+- वेळ: https://revatis-poem-world.vercel.app/poems/vel
+- बालमजुरी: https://revatis-poem-world.vercel.app/poems/baalamajuri
+- पिंपळाचे झाड: https://revatis-poem-world.vercel.app/poems/pimpalache_zhad
+- लोकमान्य: https://revatis-poem-world.vercel.app/poems/lokmanya
+- गुरु: https://revatis-poem-world.vercel.app/poems/guru3
+- जगाचे सुख आई-वडिलांच्या पायी: https://revatis-poem-world.vercel.app/poems/jagache_sukh
+- प्रवास यशाचा: https://revatis-poem-world.vercel.app/poems/pravas%20yashacha
+- Parents: https://revatis-poem-world.vercel.app/poems/parents_poem
+- एक सुंदर क्षण नात्यांचा: https://revatis-poem-world.vercel.app/poems/ek_sundar_kshan_natyancha
+- परीक्षा आली रे आता: https://revatis-poem-world.vercel.app/poems/pariksha_ali_re_ata
+- स्री शक्ती: https://revatis-poem-world.vercel.app/poems/sri_shakti
+- क्योकी मै नारी हूँ: https://revatis-poem-world.vercel.app/poems/kyoki_main_nari_hoon
+- अजून आयुष्य बाकी आहे!: https://revatis-poem-world.vercel.app/poems/ajun_ayushya_baki_aahe
+- एकदा परत जगूया: https://revatis-poem-world.vercel.app/poems/ekda_perat_jaguya
+- Winners never tweet twitters never win: https://revatis-poem-world.vercel.app/poems/winners_never_tweet
+- दादा 1: https://revatis-poem-world.vercel.app/poems/dada
+- संसाराचा सुवर्ण प्रवास: https://revatis-poem-world.vercel.app/poems/sansaracha_suvarn_pravas
+- माझे गावाकडचे जीवन: https://revatis-poem-world.vercel.app/poems/maze_gavakdache_jeevan
+- दहशतवाद आता थांबवूया: https://revatis-poem-world.vercel.app/poems/dahshatvad_ata_thambvoya
+- उन्हाळ्याचे दिवस आले: https://revatis-poem-world.vercel.app/poems/unhalyache_divas_ale
+- वीर जवान: https://revatis-poem-world.vercel.app/poems/veer_jawan
+- Life: https://revatis-poem-world.vercel.app/poems/life
+- निखळ मैत्री: https://revatis-poem-world.vercel.app/poems/nikhal-maitri
+- माझा शिवबा: https://revatis-poem-world.vercel.app/poems/mazha%20Shivba
+- सखा पांडुरंग: https://revatis-poem-world.vercel.app/poems/sakha%20panduranga
+- SBLP Trip: https://revatis-poem-world.vercel.app/poems/sblp-trip
+- कृतज्ञ: https://revatis-poem-world.vercel.app/poems/kritgnya
+- मी: https://revatis-poem-world.vercel.app/poems/mi
+- एखाद्या वेळेस: https://revatis-poem-world.vercel.app/poems/ekhadya_veles
+- नको नकोसे वाटते: https://revatis-poem-world.vercel.app/poems/nako_nakose_vatate
+- पुस्तकांचे घर: https://revatis-poem-world.vercel.app/poems/pustakanche_ghar
+- संगीत: https://revatis-poem-world.vercel.app/poems/sangeet
+- सुरळीचे जीवन: https://revatis-poem-world.vercel.app/poems/suraleeche_jeevan
+- तो बापच असतो: https://revatis-poem-world.vercel.app/poems/to_bapach_asato
+- जीवनाचे आटे: https://revatis-poem-world.vercel.app/poems/jeevanache_aate
+- एक छोटंस कुटुंब: https://revatis-poem-world.vercel.app/poems/ek_chotans_kutumb
+- एकाकी होत चाललेला वृद्धत्व: https://revatis-poem-world.vercel.app/poems/ekaki_vruddhatva
+- सुंदर बालपण जगूया: https://revatis-poem-world.vercel.app/poems/sundar_balpan_jaguya
+- जीवनाचे कोडे: https://revatis-poem-world.vercel.app/poems/jeevanache_kode
+- माझा भारत देश: https://revatis-poem-world.vercel.app/poems/maza_bharat_desh
+- भिंतीवरचे चित्र: https://revatis-poem-world.vercel.app/poems/bhintivarche_chitra
+- काय दिवस आला: https://revatis-poem-world.vercel.app/poems/kay_divas_ala
+- ती फक्त स्त्रीच असते: https://revatis-poem-world.vercel.app/poems/ti_fakt_streech_aste
+- एक दिवा: https://revatis-poem-world.vercel.app/poems/ek_diva
+- तो सन्मानाचा अलंकार: https://revatis-poem-world.vercel.app/poems/to_sanmanacha_alankar
+- AI करू शकते का?: https://revatis-poem-world.vercel.app/poems/ai_karu_shakte_ka
+- जीत गई: https://revatis-poem-world.vercel.app/poems/jeet_gayi
+- कार्यकर्ता: https://revatis-poem-world.vercel.app/poems/karyakarta
+- गाव सुंदर: https://revatis-poem-world.vercel.app/poems/gav_sundar
+- मन कवी कधी झालं: https://revatis-poem-world.vercel.app/poems/man_kavi_kadhi_zala
+- रंग मनाचे: https://revatis-poem-world.vercel.app/poems/rang_manache
+- क्या रह गया: https://revatis-poem-world.vercel.app/poems/kya_rah_gaya
+- तरी माणूस उभा आहे: https://revatis-poem-world.vercel.app/poems/tari_manus_ubha_ahe
+- शुभेच्छा देऊया का: https://revatis-poem-world.vercel.app/poems/shubhechha_deuya_ka
+- एक गोष्ट अशी ही: https://revatis-poem-world.vercel.app/poems/ek_goshta_ashi_hi
+- परंपरेची गुढी: https://revatis-poem-world.vercel.app/poems/paramparechi_gudhi
+- भारत की बेटी: https://revatis-poem-world.vercel.app/poems/bharat_ki_beti
+- माझी मराठी: https://revatis-poem-world.vercel.app/poems/mazi_marathi
+- दादा 2: https://revatis-poem-world.vercel.app/poems/dada2
