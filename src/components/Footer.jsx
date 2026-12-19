@@ -34,7 +34,7 @@ function Footer() {
   return (
     <footer className="bg-paper-warm border-t border-paper-border text-ink mt-auto">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 text-center md:text-left">
           {/* Poet Info */}
           <div>
             <h2 className="font-serif text-xl font-bold text-ink">
@@ -43,7 +43,7 @@ function Footer() {
             <p className="text-sm text-accent font-medium mt-1">
               Revati Sandip Chavan • कवयित्री
             </p>
-            <p className="text-sm text-ink-muted mt-3 leading-relaxed max-w-sm">
+            <p className="text-sm text-ink-muted mt-3 leading-relaxed max-w-sm mx-auto md:mx-0">
               शब्दांच्या माध्यमातून भावना, निसर्ग आणि जीवनमूल्यांची मांडणी करणारी १४ वर्षीय मराठी कवयित्री व “कलाकुंज” काव्यसंग्रहाची लेखिका.
             </p>
           </div>
@@ -81,7 +81,7 @@ function Footer() {
             >
               gaurichavan2005@gmail.com
             </a>
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1.5 text-sm text-ink-muted">
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-3 gap-y-1 mt-1.5 text-sm text-ink-muted">
               <a
                 href="tel:+919421725245"
                 className="hover:text-accent transition-colors"
@@ -100,7 +100,7 @@ function Footer() {
               Kopargaon, Ahilyanagar, Maharashtra, India
             </p>
 
-            <div className="flex items-center gap-2.5 mt-4">
+            <div className="flex items-center justify-center md:justify-start gap-2.5 mt-4">
               {socialLinks.map((social) => (
                 <a
                   key={social.label}

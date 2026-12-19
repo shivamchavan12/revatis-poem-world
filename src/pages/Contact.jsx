@@ -60,14 +60,18 @@ const Contact = () => {
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
       {/* Header */}
-      <div className="max-w-2xl mb-10">
-        <div className="flex items-center gap-3 mb-2">
+      <div className="max-w-2xl mx-auto text-center mb-10">
+        <div className="inline-flex items-center justify-center gap-3 mb-2">
           <span className="h-px w-8 bg-accent" aria-hidden="true" />
           <span className="text-xs font-semibold uppercase tracking-widest text-accent">
             Get in Touch
           </span>
+          <span className="h-px w-8 bg-accent" aria-hidden="true" />
         </div>
-        <h1 className="font-serif text-3xl sm:text-4xl font-bold text-ink">
+        <h1
+          className="font-serif text-3xl sm:text-4xl font-bold"
+          style={{ color: "#7A1F2B" }}
+        >
           संपर्क साधा
         </h1>
         <p className="text-sm sm:text-base text-ink-muted mt-2 leading-relaxed">

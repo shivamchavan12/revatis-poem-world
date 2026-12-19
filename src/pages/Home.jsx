@@ -109,7 +109,7 @@ function Home() {
       <section className="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-ivory/60 border-y border-paper-border/70">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
-            <div className="reveal-up">
+            <div className="reveal-up text-center lg:text-left">
               <p className="text-xs sm:text-sm font-semibold tracking-[0.18em] text-gold mb-2">
                 काव्य संग्रह
               </p>
@@ -119,7 +119,7 @@ function Home() {
               >
                 निवडक कवितांची पानं
               </h2>
-              <p className="text-sm sm:text-base text-espresso/75 mt-2 max-w-xl">
+              <p className="text-sm sm:text-base text-espresso/75 mt-2 max-w-xl mx-auto lg:mx-0">
                 रेवतीच्या काव्यसंग्रहातील निवडक मराठी कविता — विषय निवडा किंवा वाचण्यासाठी कोणत्याही कवितेवर क्लिक करा.
               </p>
             </div>
@@ -128,7 +128,7 @@ function Home() {
             <div
               role="tablist"
               aria-label="Filter poetry collection by theme"
-              className="inline-flex flex-wrap gap-1.5 bg-cream border border-paper-border rounded-full p-1"
+              className="inline-flex flex-nowrap items-center gap-1 bg-cream border border-paper-border rounded-full p-1 mx-auto lg:mx-0 max-w-full overflow-x-auto no-scrollbar"
             >
               {CATEGORIES.map((cat) => {
                 const active = activeCategory === cat.id;
@@ -139,7 +139,7 @@ function Home() {
                     aria-selected={active}
                     type="button"
                     onClick={() => setActiveCategory(cat.id)}
-                    className={`relative px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-gold ${
+                    className={`relative shrink-0 px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-gold ${
                       active ? "text-espresso" : "text-espresso/65 hover:text-espresso"
                     }`}
                   >

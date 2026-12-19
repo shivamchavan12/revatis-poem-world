@@ -20,7 +20,7 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
 const PDF_URL = `${process.env.PUBLIC_URL || ""}/Kala%20Kunj%20Book.pdf`;
 
 /* ── Single Flipbook Page Component ───────────────────────── */
-const FlipPage = forwardRef(({ pageNumber, pdfDoc, zoom }, ref) => {
+const FlipPage = forwardRef(({ pageNumber, pdfDoc }, ref) => {
   const canvasRef = useRef(null);
   const [rendered, setRendered] = useState(false);
 
@@ -34,8 +34,7 @@ const FlipPage = forwardRef(({ pageNumber, pdfDoc, zoom }, ref) => {
         const page = await pdfDoc.getPage(pageNumber);
         if (cancelled) return;
 
-        const baseScale = 1.6 * (zoom / 100);
-        const viewport = page.getViewport({ scale: baseScale });
+        const viewport = page.getViewport({ scale: 1.8 });
         const canvas = canvasRef.current;
         const context = canvas.getContext("2d");
 
@@ -55,7 +54,7 @@ const FlipPage = forwardRef(({ pageNumber, pdfDoc, zoom }, ref) => {
       cancelled = true;
       if (renderTask) renderTask.cancel();
     };
-  }, [pdfDoc, pageNumber, zoom]);
+  }, [pdfDoc, pageNumber]);
 
   return (
     <div
@@ -85,6 +84,8 @@ export default function Book() {
   const [error, setError] = useState(null);
   const [isMobile, setIsMobile] = useState(false);
   const [bookSize, setBookSize] = useState({ width: 380, height: 537 });
+  const pinchStartDistRef = useRef(null);
+  const pinchStartZoomRef = useRef(100);
 
   useEffect(() => {
     const updateSize = () => {
@@ -93,12 +94,12 @@ export default function Book() {
       const mobile = vw < 768;
       setIsMobile(mobile);
 
-      const availH = Math.max(320, vh - 270);
+      const availH = Math.max(360, vh - 220);
       const maxSingleW = mobile
-        ? vw - 56
-        : Math.floor(Math.min(vw - 96, 1020) / 2);
+        ? vw - 36
+        : Math.floor(Math.min(vw - 72, 1120) / 2);
 
-      const width = Math.max(240, Math.min(maxSingleW, Math.round(availH / 1.414)));
+      const width = Math.max(260, Math.min(maxSingleW, Math.round(availH / 1.414)));
       const height = Math.round(width * 1.414);
       setBookSize({ width, height });
     };
@@ -142,8 +143,38 @@ export default function Book() {
   const handleZoomIn = () => setZoom((z) => Math.min(160, z + 20));
   const handleReset = () => setZoom(100);
 
+  const getTouchDistance = (touches) => {
+    const dx = touches[0].clientX - touches[1].clientX;
+    const dy = touches[0].clientY - touches[1].clientY;
+    return Math.hypot(dx, dy);
+  };
+
+  const handleTouchStart = (e) => {
+    if (e.touches.length === 2) {
+      pinchStartDistRef.current = getTouchDistance(e.touches);
+      pinchStartZoomRef.current = zoom;
+    }
+  };
+
+  const handleTouchMove = (e) => {
+    if (e.touches.length === 2 && pinchStartDistRef.current) {
+      const dist = getTouchDistance(e.touches);
+      const scale = dist / pinchStartDistRef.current;
+      const nextZoom = Math.round(
+        Math.min(180, Math.max(70, pinchStartZoomRef.current * scale))
+      );
+      setZoom(nextZoom);
+    }
+  };
+
+  const handleTouchEnd = () => {
+    pinchStartDistRef.current = null;
+  };
+
   const pageWidth = bookSize.width;
   const pageHeight = bookSize.height;
+  const spreadWidth = isMobile ? pageWidth : pageWidth * 2;
+  const scaleFactor = zoom / 100;
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
@@ -231,32 +262,55 @@ export default function Book() {
 
         {!loading && !error && pdfDoc && (
           <>
-            <div className="w-full overflow-x-auto flex justify-center py-2">
-              <HTMLFlipBook
-                ref={bookRef}
-                width={pageWidth}
-                height={pageHeight}
-                size="fixed"
-                minWidth={280}
-                maxWidth={500}
-                minHeight={380}
-                maxHeight={700}
-                maxShadowOpacity={0.35}
-                showCover={true}
-                mobileScrollSupport={true}
-                usePortrait={isMobile}
-                onFlip={(e) => setCurrentPage(e.data)}
-                className="shadow-paper-hover"
+            <div
+              className="w-full overflow-auto py-2 touch-pan-x touch-pan-y"
+              style={{ maxHeight: "80vh" }}
+              onTouchStart={handleTouchStart}
+              onTouchMove={handleTouchMove}
+              onTouchEnd={handleTouchEnd}
+            >
+              <div
+                className="mx-auto"
+                style={{
+                  width: `${Math.round(spreadWidth * scaleFactor)}px`,
+                  height: `${Math.round(pageHeight * scaleFactor)}px`,
+                }}
               >
-                {Array.from({ length: numPages }, (_, index) => (
-                  <FlipPage
-                    key={index + 1}
-                    pageNumber={index + 1}
-                    pdfDoc={pdfDoc}
-                    zoom={zoom}
-                  />
-                ))}
-              </HTMLFlipBook>
+                <div
+                  className="transition-transform duration-150"
+                  style={{
+                    width: `${spreadWidth}px`,
+                    height: `${pageHeight}px`,
+                    transform: `scale(${scaleFactor})`,
+                    transformOrigin: "top left",
+                  }}
+                >
+                  <HTMLFlipBook
+                    ref={bookRef}
+                    width={pageWidth}
+                    height={pageHeight}
+                    size="fixed"
+                    minWidth={280}
+                    maxWidth={500}
+                    minHeight={380}
+                    maxHeight={700}
+                    maxShadowOpacity={0.35}
+                    showCover={true}
+                    mobileScrollSupport={true}
+                    usePortrait={isMobile}
+                    onFlip={(e) => setCurrentPage(e.data)}
+                    className="shadow-paper-hover"
+                  >
+                    {Array.from({ length: numPages }, (_, index) => (
+                      <FlipPage
+                        key={index + 1}
+                        pageNumber={index + 1}
+                        pdfDoc={pdfDoc}
+                      />
+                    ))}
+                  </HTMLFlipBook>
+                </div>
+              </div>
             </div>
 
             {/* Page Navigation Controls */}
